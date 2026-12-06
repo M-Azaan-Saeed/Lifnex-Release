@@ -1,0 +1,46 @@
+
+name: Lifnex User Feedback
+description: Share your experience and rate Lifnex.
+title: "[FEEDBACK] "
+labels: ["user-feedback"]
+body:
+  - type: dropdown
+    id: rating
+    attributes:
+      label: Rate Lifnex
+      options:
+        - "5 - Excellent"
+        - "4 - Very Good"
+        - "3 - Good"
+        - "2 - Needs Improvement"
+        - "1 - Poor"
+    validations:
+      required: true
+
+  - type: textarea
+    id: experience
+    attributes:
+      label: Your Experience
+      description: Tell us about your experience using Lifnex.
+      placeholder: Share your feedback...
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestions
+    attributes:
+      label: Suggestions
+      description: What would you like us to improve?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: recommendation
+    attributes:
+      label: Would you recommend Lifnex?
+      options:
+        - Yes
+        - Maybe
+        - No
+    validations:
+      required: true
